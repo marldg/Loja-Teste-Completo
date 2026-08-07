@@ -1,16 +1,46 @@
-# React + Vite
+# Site Loja Completo
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interface web em React + Tailwind CSS para gerenciar e visualizar dados dos projetos [Automação de Loja](https://github.com/marldg/automacaodeloja) e [Análise de Loja](https://github.com/marldg/analisedaloja).
 
-Currently, two official plugins are available:
+## Tecnologias
+- React 18
+- Tailwind CSS
+- JavaScript
+- HTML5
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Pré-requisitos
+- O projeto [automacaodeloja](https://github.com/marldg/automacaodeloja) rodando em `http://localhost:8080`
 
-## React Compiler
+## Como rodar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/marldg/Site-Loja-Completo.git
+cd Site-Loja-Completo
+```
 
-## Expanding the Oxlint configuration
+Abre o `index.html` direto no navegador ou usa o **Live Server** do VS Code.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Funcionalidades
+
+### Automação
+- Cadastrar, listar e deletar produtos
+- Cadastrar, listar e deletar clientes
+- Badge de estoque disponível/esgotado em tempo real
+
+### Análise
+- Dashboard com total de vendas, quantidade de pedidos e status da automação
+- Registrar novas vendas com múltiplos itens
+- Histórico completo de vendas
+
+## Estrutura
+
+```
+Site-Loja-Completo/
+├── index.html
+└── src/
+    └── App.jsx
+```
+
+## Projetos relacionados
+- [Automação de Loja](https://github.com/marldg/automacaodeloja) — API REST Spring Boot + MySQL
+- [Análise de Loja](https://github.com/marldg/analisedaloja) — Dashboard JavaFX
