@@ -1,46 +1,46 @@
-# Site Loja Completo
+# Store Test Site (API Consumer)
 
-Interface web em React + Tailwind CSS para gerenciar e visualizar dados dos projetos [Automação de Loja](https://github.com/marldg/automacaodeloja) e [Análise de Loja](https://github.com/marldg/analisedaloja).
+Web interface built with React + Tailwind CSS to manage and visualize data from the [Store Automation](https://github.com/marldg/StoreAutomationSystem-API) and [Store Analysis](https://github.com/marldg/StoreDataAnalysis-API) projects.
 
-## Tecnologias
+## Technologies
 - React 18
 - Tailwind CSS
 - JavaScript
 - HTML5
 
-## Pré-requisitos
-- O projeto [automacaodeloja](https://github.com/marldg/automacaodeloja) rodando em `http://localhost:8080`
+## Prerequisites
+- The [automacaodeloja](https://github.com/marldg/StoreAutomationSystem-API) project running at `http://localhost:8080`
 
-## Como rodar
+## How to run
 
 ```bash
-git clone https://github.com/marldg/Site-Loja-Completo.git
-cd Site-Loja-Completo
+git clone https://github.com/marldg/Loja-Teste-Completo.git
+cd Loja-Teste-Completo
 ```
 
-Abre o `index.html` direto no navegador ou usa o **Live Server** do VS Code.
+Open `index.html` directly in the browser or use the **Live Server** extension in VS Code.
 
-## Funcionalidades
+## Features
 
-### Automação
-- Cadastrar, listar e deletar produtos
-- Cadastrar, listar e deletar clientes
-- Badge de estoque disponível/esgotado em tempo real
+**Automation**
+- Create, list and delete products
+- Create, list and delete customers
+- Real-time stock availability badge (available/out of stock)
 
-### Análise
-- Dashboard com total de vendas, quantidade de pedidos e status da automação
-- Registrar novas vendas com múltiplos itens
-- Histórico completo de vendas
+**Analysis**
+- Dashboard with total sales, number of orders and automation status
+- Register new sales with multiple items
+- Full sales history
 
-## Estrutura
+## Project structure
 
 ```
-Site-Loja-Completo/
+Loja-Teste-Completo/
 ├── index.html
 └── src/
     └── App.jsx
 ```
 
-## Projetos relacionados
-- [Automação de Loja](https://github.com/marldg/automacaodeloja) — API REST Spring Boot + MySQL
-- [Análise de Loja](https://github.com/marldg/analisedaloja) — Dashboard JavaFX
+## Related projects
+- [Store Automation](https://github.com/marldg/StoreAutomationSystem-API) — REST API Spring Boot + MySQL
+- [Store Analysis](https://github.com/marldg/StoreDataAnalysis-API) — JavaFX Dashboard
