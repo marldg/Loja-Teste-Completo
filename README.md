@@ -9,7 +9,7 @@ Web interface built with React + Tailwind CSS to manage and visualize data from 
 - HTML5
 
 ## Prerequisites
-- The [automacaodeloja](https://github.com/marldg/StoreAutomationSystem-API) project running at `http://localhost:8080`
+- The [Store Automation System API](https://github.com/marldg/StoreAutomationSystem-API) project running at `http://localhost:8080`
 
 ## How to run
 
